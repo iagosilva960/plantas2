@@ -1,0 +1,5 @@
+{
+  "name": "Identificador de plantas Klind",
+  "description": "A progressive web application that uses AI to identify plants from user-uploaded images and provides detailed information and care instructions.",
+  "requestFramePermissions": []
+}

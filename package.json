@@ -1,0 +1,23 @@
+{
+  "name": "identificador-de-plantas-klind",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "build": "esbuild src/index.tsx --bundle --outfile=public/build.js --loader:.tsx=tsx --jsx=automatic"
+  },
+  "dependencies": {
+    "@google/genai": "^1.16.0",
+    "express": "^4.19.2",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "esbuild": "^0.21.4",
+    "typescript": "^5.4.5"
+  }
+}
